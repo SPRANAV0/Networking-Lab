@@ -1,4 +1,4 @@
-<h1 align="center">Networking Assignments</h1>
+<h1 align="center">Networking Lab</h1>
 
 <p align="center">
   A collection of Python-based networking lab exercises covering socket programming and low-level communication protocol simulation (UART, SPI, I2C).
